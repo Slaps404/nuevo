@@ -42,6 +42,7 @@ Harmonizing **5.3 years of federal NHTSA Standing General Order (SGO 2021-01) AD
 - [`av_actuarial_model.py`](av_actuarial_model.py) — Reproducible Python engine (NHTSA harmonization, bootstrap CIs, $\chi^2$ tests, 50k Monte Carlo, 4-city stress tests, Tornado sensitivity, figure generation).
 - [`results/model_summary.json`](results/model_summary.json) — Exact serialized empirical & simulation outputs.
 - [`figures/`](figures/) — All 5 publication-grade PNG figures (`fig1`–`fig5`).
+- [`TOPIC_SCOUTING.md`](TOPIC_SCOUTING.md) — Project Phase topic shortlist, past-finalist conflicts (incl. AV), and verified datasets.
 - [`PLAYBOOK.md`](PLAYBOOK.md) · [`scenario_quest_draft.md`](scenario_quest_draft.md) · [`solve_scenario_quest.py`](solve_scenario_quest.py) — Phase 1 Scenario Quest (AV Pilot: NovaGo / NovaGoxi) playbook, draft responses, and `.xlsx` auto-solver.
 
 ---
