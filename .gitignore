@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/*.csv
+data/*.xlsx
+data/*.xls
+results/dashboard.html
